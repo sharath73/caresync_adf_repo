@@ -237,8 +237,7 @@
 		],
 		"parameters": {
 			"table_id": {
-				"type": "string",
-				"defaultValue": "1"
+				"type": "string"
 			}
 		},
 		"variables": {

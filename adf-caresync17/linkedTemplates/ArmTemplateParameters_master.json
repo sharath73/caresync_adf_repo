@@ -1,0 +1,42 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adf-caresync17"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_server": {
+			"value": "caresync-server17.database.windows.net"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_database": {
+			"value": "caresync-db17"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_userName": {
+			"value": "Admin123"
+		},
+		"LS_AzureDatabricks_properties_typeProperties_existingClusterId": {
+			"value": "1209-143603-6qkuq4rf"
+		},
+		"ls_AzureKeyVault_properties_typeProperties_baseUrl": {
+			"value": "https://caresync-keyvault17.vault.azure.net/"
+		},
+		"ls_adls_properties_typeProperties_url": {
+			"value": "https://caresyncproject17.dfs.core.windows.net/"
+		},
+		"ls_postgressql_properties_typeProperties_server": {
+			"value": "ep-rapid-darkness-bitb6yws-pooler.c-5.ap-southeast-1.aws.neon.tech"
+		},
+		"ls_postgressql_properties_typeProperties_database": {
+			"value": "neondb"
+		},
+		"ls_postgressql_properties_typeProperties_username": {
+			"value": "neondb_owner"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}

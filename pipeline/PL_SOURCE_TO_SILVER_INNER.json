@@ -276,7 +276,7 @@
 								"source": {
 									"type": "AzureSqlSource",
 									"sqlReaderQuery": {
-										"value": "select watermark_value from activity('Read Table Details').output.firstRow.source_table_name where  table_id= @{pipeline().parameters.table_id} ",
+										"value": "select watermark_value from @{activity('Read Table Details').output.firstRow.source_table_name} where  table_id= @{pipeline().parameters.table_id} ",
 										"type": "Expression"
 									},
 									"queryTimeout": "02:00:00",

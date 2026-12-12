@@ -550,7 +550,7 @@
 						},
 						"userProperties": [],
 						"typeProperties": {
-							"notebookPath": "/caresync-repo/landing_to_bronze",
+							"notebookPath": "/caresync-repo/caresync-adb-repo/landing_to_bronze",
 							"baseParameters": {
 								"source_system": {
 									"value": "@activity('Read Table Details').output.firstRow.source_system",
@@ -595,7 +595,7 @@
 						},
 						"userProperties": [],
 						"typeProperties": {
-							"notebookPath": "/caresync-repo/bronze_to_silver",
+							"notebookPath": "/caresync-repo/caresync-adb-repo/bronze_to_silver",
 							"baseParameters": {
 								"table_name": {
 									"value": "@activity('Read Table Details').output.firstRow.silver_table_name",

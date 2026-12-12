@@ -151,7 +151,7 @@
 				"typeProperties": {
 					"variableName": "logic_apps_body",
 					"value": {
-						"value": "{\n    \"subject: : \"@{variables('email subject')}\",\n\"email_receipents\" : \"@{pipeline().globalParameters.email_receipent}\",\n\"body_header\" :\"@{variables('body header')}\",\n\"body_footer: : \"@{variables('preapre body footer')}\",\n\"status_table :activity('read all tables status').output.value\n}",
+						"value": "{\n    \"subject: : \"@{variables('email subject')}\",\n\"email_receipents\" : \"@{pipeline().globalParameters.email_receipent}\",\n\"body_header\" :\"@{variables('body header')}\",\n\"body_footer: : \"@{variables('preapre body footer')}\",\n\"status_table :@{activity('read all tables status').output.value}\n}",
 						"type": "Expression"
 					}
 				}

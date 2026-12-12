@@ -997,6 +997,7 @@
 				"activities": [
 					{
 						"name": "Copy data1",
+						"description": "test_pipeline",
 						"type": "Copy",
 						"dependsOn": [],
 						"policy": {
